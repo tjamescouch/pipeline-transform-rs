@@ -1,0 +1,11 @@
+[package]
+name = "pipeline-transform"
+version = "0.1.0"
+edition = "2021"
+description = "Lazy-evaluated, composable data processing pipelines with async support"
+
+[dependencies]
+futures = "0.3"
+
+[dev-dependencies]
+tokio = { version = "1", features = ["full"] }
